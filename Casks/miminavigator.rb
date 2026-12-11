@@ -1,6 +1,6 @@
 cask "miminavigator" do
-  version "0.9.2.6"
-  sha256 "970fb83523f7e21f66a2531285fa8116c02372e4835b66341ce84c2b93beffe3"
+  version "0.9.2.7"
+  sha256 "ed1692042865801c6dcb9d01f1f084b37ec5e23964b20031d12c3e2f5cbbadaf"
 
   url "https://github.com/senatov/MiMiNavigator/releases/download/v#{version}/MiMiNavigator-#{version}.dmg"
   name "MiMiNavigator"
